@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">IUES ERP</string>
+    <string name="action_refresh">새로고침</string>
+    <string name="action_settings">서버 IP 설정</string>
+    <string name="action_home">처음으로</string>
+    <string name="dialog_title_settings">ERP 서버 주소 설정</string>
+    <string name="dialog_message_settings">접속할 ERP 서버의 URL을 입력하세요. (예: http://192.168.1.100:5174)</string>
+    <string name="dialog_hint_url">http://10.0.2.2:5174</string>
+    <string name="button_save">저장</string>
+    <string name="button_cancel">취소</string>
+    <string name="error_offline_title">인터넷 연결 끊김</string>
+    <string name="error_offline_desc">네트워크 상태를 확인하고 다시 시도해 주세요.</string>
+    <string name="button_retry">다시 시도</string>
+    <string name="toast_url_saved">서버 주소가 저장되었습니다. 새로고침합니다.</string>
+    <string name="toast_url_invalid">올바른 URL 형식을 입력하세요.</string>
+</resources>

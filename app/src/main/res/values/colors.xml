@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Indigo & Corporate Theme -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2F6</color>
+    <color name="accent">#10B981</color>
+    
+    <!-- Neutrals -->
+    <color name="background">#F4F6F9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_main">#0F172A</color>
+    <color name="text_sub">#64748B</color>
+    <color name="border">#E2E8F0</color>
+    
+    <!-- Error/Warning -->
+    <color name="error">#EF4444</color>
+</resources>
